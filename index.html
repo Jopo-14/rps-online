@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>RPS Online - Mobile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>RPS Online</h1>
+      <div id="status">Conectando...</div>
+    </header>
+
+    <main id="main">
+      <section id="lobby">
+        <p>Procurando jogador...</p>
+        <button id="cancelBtn" hidden>Cancelar</button>
+      </section>
+
+      <section id="game" class="hidden">
+        <div id="scoreboard">
+          <div class="player" id="player1">Você: <span id="pYourPoints">0</span></div>
+          <div class="player" id="player2">Oponente: <span id="pOppPoints">0</span></div>
+        </div>
+
+        <div id="roundInfo">Rodada <span id="roundNum">0</span></div>
+        <div id="timer">3</div>
+
+        <div id="choices">
+          <button class="choice" data-choice="rock">✊<div>Pedra</div></button>
+          <button class="choice" data-choice="paper">✋<div>Papel</div></button>
+          <button class="choice" data-choice="scissors">✌️<div>Tesoura</div></button>
+        </div>
+
+        <div id="lastResult"></div>
+
+        <div id="controls">
+          <button id="soundToggle">Som: On</button>
+          <button id="rematch" hidden>Rematch</button>
+        </div>
+      </section>
+
+      <section id="end" class="hidden">
+        <h2 id="endText"></h2>
+        <button id="playAgain">Jogar de Novo</button>
+      </section>
+    </main>
+
+    <footer>
+      <small>Regra: ganha 1 ponto quem vencer 2 rodadas seguidas. Primeiro a 5 pontos vence.</small>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
